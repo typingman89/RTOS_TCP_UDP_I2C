@@ -1,0 +1,20 @@
+../Core/Src/AppController.cpp:20:23:void __tcf_0()	8	static
+../Core/Src/AppController.cpp:18:6:void CPP_App_Start()	8	static
+../Core/Src/AppController.cpp:26:1:AppController::AppController()	16	static
+../Core/Src/AppController.cpp:34:1:AppController::~AppController()	16	static
+../Core/Src/AppController.cpp:34:1:virtual AppController::~AppController()	16	static
+../Core/Src/AppController.cpp:38:6:void AppController::initAndRun()	24	static
+../Core/Src/AppController.cpp:65:6:)	28	static
+../Core/Src/AppController.cpp:81:6:void AppController::printSystemStats()	536	static
+../Core/Src/AppController.cpp:105:6:static void AppController::wrapperTcpEcho(void*)	24	static
+../Core/Src/AppController.cpp:111:6:static void AppController::wrapperUdpEcho(void*)	24	static
+../Core/Src/AppController.cpp:116:6:static void AppController::wrapperI2cControl(void*)	24	static
+../Core/Src/AppController.cpp:123:6:void AppController::taskTcpEcho()	80	static
+../Core/Src/AppController.cpp:160:6:void AppController::taskUdpEcho()	24	static
+../Core/Src/AppController.cpp:183:6:void AppController::taskI2cControl()	16	static
+../Core/Src/AppController.cpp:223:6:void AppController::scanI2C()	32	static
+../Core/Src/AppController.cpp:254:6:void AppController::lcd_send_internal(char, int)	40	static
+../Core/Src/AppController.cpp:271:6:void AppController::lcd_send_cmd(char)	16	static
+../Core/Src/AppController.cpp:275:6:void AppController::lcd_send_data(char)	16	static
+../Core/Src/AppController.cpp:279:6:void AppController::lcd_send_string(char*)	16	static
+../Core/Src/AppController.cpp:285:6:void AppController::lcd_init()	16	static
